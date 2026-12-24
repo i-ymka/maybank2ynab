@@ -99,3 +99,5 @@ Pure JavaScript · [PDF.js](https://mozilla.github.io/pdf.js/) · [YNAB API](htt
 ---
 
 MIT License
+
+Made by [ymka](https://iymka.com).
