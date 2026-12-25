@@ -100,4 +100,4 @@ Pure JavaScript · [PDF.js](https://mozilla.github.io/pdf.js/) · [YNAB API](htt
 
 MIT License
 
-Made by [ymka](https://iymka.com).
+Made by [ymka](https://iymka.com/). No YNAB, and you only need the transactions in Excel? [Bank PDF](https://statement.iymka.com/) does that, and nothing is uploaded there either. [How it checks its own sums](https://iymka.com/web/bank-statement-converter/).
